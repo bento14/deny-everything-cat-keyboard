@@ -2,9 +2,10 @@
 
 Make.fun one-frame picture entry. A cat sits on a keyboard, one paw
 still planted on the glowing red key, the other raised palm-out in
-denial, wide innocent eyes on the viewer -- while the monitor behind
+denial, huge side-glancing eyes, a "WHO, ME?" speech bubble, one paw
+squashing the glowing red ENTER key -- while the monitor behind
 it glows with a gibberish resignation email: TO: BOSS, ASDFGHJK,
-QWERTYUI, I QUIT!, SEND button armed.
+QWERTYUI, I QUIT!!, SEND button armed. (v2 upgrade.)
 
 `main.py` is zero-dependency (stdlib rasteriser + PNG encoder + a
 hand-drawn 5x7 block font) and writes `/output/entry.png`
